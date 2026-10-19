@@ -223,6 +223,13 @@
             access: 'Umum',
             loader: 'v8',
             rilis: '2026-10-05'
+        },{
+            nama: 'Saham-Kurs-Emas.wasm',
+            link: 'https://williamyaps.github.io/wasm/list/Saham-Kurs-Emas.wasm',
+            fungsi: 'Animasi Elite 3D Saham Kurs dan Emas',
+            access: 'Umum',
+            loader: 'v8',
+            rilis: '2026-10-19'
         }];
 
         let sortConfig = { key: null, direction: 'asc' };
@@ -378,8 +385,8 @@
 
         document.addEventListener('DOMContentLoaded', function() {
             searchClear.classList.add('hidden');
-            sortConfig.key = 'nama';
-            sortConfig.direction = 'asc';
+            sortConfig.key = 'rilis';
+            sortConfig.direction = 'desc';
             renderTable('', sortConfig.key, sortConfig.direction);
         });
     </script>
